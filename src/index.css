@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors */
+  --color-accent: #C88A2B;
+  --color-success: #1E6F4E;
+  --color-warning: #B45309;
+
+  --color-light-primary: #041534;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B2A4A;
+  --color-light-on-primary-container: #D9E2FF;
+
+  --color-light-secondary: #835400;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFB957;
+  --color-light-on-secondary-container: #452B00;
+
+  --color-light-tertiary: #211300;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #3C2600;
+  --color-light-on-tertiary-container: #E7C08B;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8F9FB;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F8F9FB;
+  --color-light-surface-dim: #D8DADC;
+  --color-light-surface-bright: #F8F9FB;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F6;
+  --color-light-surface-container: #ECEEF0;
+  --color-light-surface-container-high: #E6E8EA;
+  --color-light-surface-container-highest: #E0E3E5;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #E1E2EB;
+  --color-light-on-surface-variant: #45464E;
+  --color-light-outline: #75777F;
+  --color-light-outline-variant: #C5C6CF;
+  --color-light-inverse-surface: #2D3133;
+  --color-light-inverse-on-surface: #EFF1F3;
+  --color-light-inverse-primary: #B7C6EE;
+
+  /* Spacing Scale */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 40px;
+  --spacing-section-lg: 64px;
+  --spacing-page-margin-mobile: 16px;
+  --spacing-page-margin-desktop: 24px;
+
+  /* Typography Families */
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-headline: "Manrope", system-ui, sans-serif;
+  --font-title: "Manrope", system-ui, sans-serif;
+  --font-body: "Ubuntu", system-ui, sans-serif;
+  --font-label: "Ubuntu", system-ui, sans-serif;
+  --font-mono: "Fragment Mono", ui-monospace, monospace;
+
+  /* Type Scale */
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 3.375rem;
+  --text-display-lg--letter-spacing: -0.03125rem;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.015625rem;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.375rem;
+  --text-headline-lg--letter-spacing: -0.015625rem;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.875rem;
+  --text-headline-md--letter-spacing: -0.009375rem;
+
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.625rem;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1rem;
+  --text-body-sm--letter-spacing: 0.00625rem;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.00625rem;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.015625rem;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.01875rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
